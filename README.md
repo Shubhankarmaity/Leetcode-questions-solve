@@ -336,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0486-predict-the-winner) |
@@ -1278,4 +1279,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
