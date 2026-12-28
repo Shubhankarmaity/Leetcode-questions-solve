@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4024-nearest-available-drone](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/4024-nearest-available-drone) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Binary Search
@@ -489,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shubhankarmaity/Leetcode-questions-solve/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Rolling Hash
 |  |
 | ------- |
